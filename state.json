@@ -1,0 +1,13 @@
+{
+    "test_type": "PHQ9",
+    "current_index": 2,
+    "answers": {
+        "phq9_q1": 0,
+        "phq9_q2": 0
+    },
+    "completed": false,
+    "meta": {
+        "locale": "vi-VN",
+        "started_at": "2025-09-18T14:00:00+07:00"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "PHQ4": [
+      { "id": "phq4_q1", "order": 1, "text": "Cảm thấy bồn chồn, lo âu hoặc dễ cáu kỉnh?" },
+      { "id": "phq4_q2", "order": 2, "text": "Không thể ngừng hoặc kiểm soát được sự lo lắng?" },
+      { "id": "phq4_q3", "order": 3, "text": "Cảm thấy ít hứng thú hoặc không vui khi làm mọi việc?" },
+      { "id": "phq4_q4", "order": 4, "text": "Cảm thấy chán nản, thất vọng hoặc tuyệt vọng?" }
+    ],
+    "PHQ9": [
+      { "id": "phq9_q1", "order": 1, "text": "Ít hứng thú hoặc không thấy vui khi làm mọi việc." },
+      { "id": "phq9_q2", "order": 2, "text": "Cảm thấy buồn bã, chán nản hoặc tuyệt vọng." },
+      { "id": "phq9_q3", "order": 3, "text": "Khó ngủ, ngủ không yên, hoặc ngủ quá nhiều." },
+      { "id": "phq9_q4", "order": 4, "text": "Cảm thấy mệt mỏi hoặc thiếu năng lượng." },
+      { "id": "phq9_q5", "order": 5, "text": "Ăn không ngon miệng hoặc ăn quá nhiều." },
+      { "id": "phq9_q6", "order": 6, "text": "Cảm thấy tồi tệ về bản thân hoặc tự trách." },
+      { "id": "phq9_q7", "order": 7, "text": "Khó tập trung (đọc báo, xem TV...)."},
+      { "id": "phq9_q8", "order": 8, "text": "Chậm chạp rõ rệt hoặc bồn chồn đứng ngồi không yên." },
+      { "id": "phq9_q9", "order": 9, "text": "Nghĩ rằng tốt hơn nếu bạn chết đi, hoặc muốn tự làm hại bản thân." }
+    ]
+  }
